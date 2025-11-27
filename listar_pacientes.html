@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+<h2>Lista de Pacientes</h2>
+<ul>
+{% for paciente in pacientes %}
+    <li>
+        <img src="{{ paciente.imagem }}" alt="{{ paciente.nome }}" width="80">
+        <a href="{{ url_for('detalhe_paciente', paciente_id=paciente.id) }}">
+            {{ paciente.nome }} ({{ paciente.idade }} anos)
+        </a>
+        — {{ paciente.condicao }}
+    </li>
+{% endfor %}
+</ul>
+{% endblock %}

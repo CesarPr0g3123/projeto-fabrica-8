@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+<h2>{{ medico.nome }}</h2>
+<img src="{{ medico.imagem }}" alt="{{ medico.nome }}" width="200">
+<p><strong>Especialidade:</strong> {{ medico.especialidade }}</p>
+<p><strong>Anos de experiência:</strong> {{ medico.experiencia }}</p>
+<a href="{{ url_for('listar_medicos') }}">← Voltar</a>
+{% endblock %}

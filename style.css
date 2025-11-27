@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: brown;
+    color: #333;
+}
+
+header, footer {
+    background: #0078D7;
+    color: green;
+    text-align: center;
+    padding: 3em;
+}
+
+main {
+    padding: 2em;
+}
+
+img {
+    border-radius: 10px;
+}
+
+a {
+    color: #0078D7;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
